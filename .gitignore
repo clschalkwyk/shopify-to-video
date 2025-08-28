@@ -1,0 +1,5 @@
+.idea
+.venv
+.docs
+spec.md
+.env
